@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+
+<body>
+    <h1>Cadastro no Curso De Informática</h1>
+    <form action="" method="post"> <!--para iniciar um formulario-->
+        Nome completo:
+        <label for="inome" name="nome"></label> <!-- o label é para sinalizar a informação quer virá-->
+        <input type="text" name="nome" id="inome" placeholder="Digite seu nome" required>
+        <!--o input ja serve pra criar a lacuna pra por a informação sinalizada-->
+        <p> Idade:
+            <label for="iidade"></label>
+            <input type="number" name="idade" id="iidade" placeholder="Digite sua idade" required>
+            <!--o "type number" serve para que sinalize que naquela lacuna só possa ser colocado numeros-->
+        </p>
+        <p>E-mail:
+            <label for="iemail" name="email"></label>
+            <input type="email" name="email" id="iemail" placeholder="Digite seu e-mail" required>
+            <!--o "o type e-mail" serve para quese torne obrigatório o @ na hora de por o email-->
+        </p>
+        <p>Senha:
+            <label for="isenha" name="senha"></label>
+            <input type="password" name="senha" id="isenha" placeholder="Dogite a senha" required>
+            <!--o "type passeord" é para deixar a senha que for digitada seja vista apenas como asteristicos-->
+        </p>
+        <p>Turno:
+            <br>
+            <input type="radio" name="cor" id="imanã">
+            <label for="imanã">Manhã</label>
+
+            <input type="radio" name="cor" id="itarde">  <!-- esse input eu usei para criar a area de seleção do turno do curso-->
+            <label for="itarde">Tarde</label>
+
+            <input type="radio" name="cor" id="inoite">
+            <label for="inoite">Noite</label>
+        </p>
+        <p>Interesses:
+            <br>
+            <input type="checkbox" name="Programação">
+            <label for="iprogramação">Programação</label>
+
+            <input type="checkbox" name="Design">
+            <label for="idesign">Design</label> <!--ja esse input foi para o candidato selecionar o curso -->
+
+            <input type="checkbox" name="Games">
+            <label for="igames">Games</label>
+
+            <input type="checkbox" name="redes">
+            <label for="iredes">redes</label>
+        </p>
+        <p>Cidade:
+            <select name="icidade" id="cidade" required>
+                <option value="">Selecione...</option>
+                <option value="">São Paulo</option> <!-- o option value foi para colocar as opções pro candidato selecionar o estado-->
+                <option value="">Rio de Janeiro</option>
+                <option value="">Belo Horizonte</option>
+            </select>
+        </p>
+        <p>
+            <label for="imensagem">Mensagem:</label><br>
+            <textarea name="" id="" cols="30" rows="5" placeholder="Digite Sua mensagem aqui..."></textarea>
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+        <!-- o placeholder é para sinalizar  onde e o que tem q ser escrito,e o required é para que se torne obrigatório preencher a lacuna -->
+    </form>
+</body>
+</html>
